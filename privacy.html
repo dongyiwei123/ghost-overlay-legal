@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Ghost Overlay</title>
+  <style>
+    :root { --bg: #f6f7f8; --card: #ffffff; --text: #11161d; --muted: #5b6675; --accent: #0d9488; --border: #e5e8ec; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+    .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    select { padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); background: #fff; font-size: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 22px 0 8px; font-size: 18px; }
+    p, li { font-size: 15px; color: #27313f; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #ccfbf1; color: #0f766e; font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a href="./index.html">&larr; Ghost Overlay Legal</a>
+      <select id="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="es">Español</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="zh-Hans">简体中文</option>
+      </select>
+    </div>
+    <div class="card" id="content"></div>
+  </div>
+  <script>
+    const COPY = {
+      en: {
+        badge: "100% ON-DEVICE · ZERO SERVERS",
+        title: "Privacy Policy",
+        updated: "Last updated: December 8, 2026 · App: Ghost Overlay",
+        sections: [
+          ["1. Core Privacy Commitment", "Ghost Overlay runs completely offline on your Apple device. We do not operate user account servers, we do not require sign-in, and we do not collect, upload, sell, or share any of your photos or personal data."],
+          ["2. Local Storage Only", "All photos, alignment transforms, metrics, posters, GIFs, and ZIP backup files remain strictly inside your iPhone local sandbox. We have zero access to your media."],
+          ["3. On-Device AI Processing", "Edge outlines, semantic segmentation, and difference heatmaps are computed locally using Apple CoreML / ONNX Runtime. No image ever leaves your device for AI inference."],
+          ["4. Device Permissions", "Camera (capture aligned photos), Photo Library Read/Write (import photos and save exported posters/GIFs), Face ID / Touch ID (optional local app lock verified solely by iOS), Motion Sensors (live level indicator), and Local Notifications (optional reminders)."],
+          ["5. In-App Purchases", "Optional Pro subscriptions and lifetime purchases are processed directly by Apple App Store (StoreKit 2). We never see or store your payment credentials."],
+          ["6. Contact", "Questions? Email us at 1132324187@qq.com."]
+        ]
+      },
+      ja: {
+        badge: "100% 端末内処理 · サーバー送信なし",
+        title: "プライバシーポリシー",
+        updated: "最終更新日: 2026年12月8日 · アプリ: Ghost Overlay",
+        sections: [
+          ["1. 基本方針", "Ghost Overlay は完全に端末内（オフライン）で動作するアプリです。アカウント登録は不要で、写真や個人データを外部サーバーへ収集・送信・共有することは一切ありません。"],
+          ["2. ローカル保存", "撮影・取り込みした写真、位置合わせ情報、数値、ポスター、GIF、ZIPバックアップはすべて iPhone 内のローカルストレージのみに保存されます。"],
+          ["3. 端末内 AI 処理", "輪郭検出、領域分割、差分ヒートマップ解析はすべて CoreML / ONNX により端末内で完結します。"],
+          ["4. アクセス権限の用途", "カメラ（重ね撮影）、写真（読込・書出）、Face ID / Touch ID（任意ロック）、モーションセンサー（水平ガイド）、ローカル通知（任意リマインダー）のみに使用します。"],
+          ["5. アプリ内課金", "Pro プランの決済は Apple App Store により処理され、決済情報を当社が取得・保存することはありません。"],
+          ["6. お問い合わせ", "ご質問は 1132324187@qq.com までご連絡ください。"]
+        ]
+      },
+      ko: {
+        badge: "100% 온디바이스 · 서버 업로드 없음",
+        title: "개인정보 처리방침",
+        updated: "최종 업데이트: 2026년 12월 8일 · 앱: Ghost Overlay",
+        sections: [
+          ["1. 핵심 약속", "Ghost Overlay는 기기 내에서 완전히 오프라인으로 동작합니다. 회원 가입이나 로그인을 요구하지 않으며, 사진이나 개인 데이터를 외부 서버로 수집·업로드·공유하지 않습니다."],
+          ["2. 로컬 저장", "모든 사진, 정렬 데이터, 수치, 포스터, GIF, ZIP 백업 파일은 사용자의 iPhone 로컬 샌드박스 내에만 보관됩니다."],
+          ["3. 온디바이스 AI 처리", "윤곽 검출, 시맨틱 세그멘테이션 및 차이 히트맵 분석은 기기 내 CoreML / ONNX로 처리됩니다."],
+          ["4. 기기 권한 사용", "카메라(동일 구도 촬영), 사진 보관함(가져오기 및 저장), Face ID / Touch ID(선택적 잠금), 모션 센서(수평 가이드), 로컬 알림(선택적 리마인더)에만 사용됩니다."],
+          ["5. 인앱 결제", "Pro 구독 및 평생 소장 결제는 Apple App Store(StoreKit 2)를 통해 처리되며 당사는 결제 정보를 저장하지 않습니다."],
+          ["6. 문의", "문의사항은 1132324187@qq.com 으로 연락해 주세요."]
+        ]
+      },
+      es: {
+        badge: "100% EN EL DISPOSITIVO · CERO SERVIDORES",
+        title: "Política de Privacidad",
+        updated: "Última actualización: 8 de diciembre de 2026 · App: Ghost Overlay",
+        sections: [
+          ["1. Compromiso de privacidad", "Ghost Overlay funciona completamente sin conexión en tu dispositivo Apple. No operamos servidores de cuentas, no pedimos registro y nunca recopilamos ni subimos tus fotos."],
+          ["2. Solo almacenamiento local", "Todas las fotos, ajustes de alineación, métricas, pósters, GIFs y copias ZIP permanecen exclusivamente en tu iPhone."],
+          ["3. IA en el dispositivo", "La detección de bordes, segmentación semántica y mapas de calor se ejecutan localmente mediante CoreML / ONNX."],
+          ["4. Permisos del dispositivo", "Cámara (captura alineada), Fototeca (importar y guardar exportaciones), Face ID / Touch ID (bloqueo local opcional), Sensores de movimiento (nivel en tiempo real) y Notificaciones locales."],
+          ["5. Compras dentro de la app", "Las suscripciones y compras vitalicias se procesan directamente a través de Apple App Store."],
+          ["6. Contacto", "Si tienes dudas, escríbenos a 1132324187@qq.com."]
+        ]
+      },
+      "zh-Hant": {
+        badge: "100% 純本地運算 · 零伺服器上傳",
+        title: "隱私權政策",
+        updated: "最後更新：2026-12-08 · 應用：Ghost Overlay（同影日記）",
+        sections: [
+          ["1. 核心承諾", "本應用完全在您的 Apple 裝置本地離線運行，無須註冊帳號，亦不會收集、上傳、出售或分享您的任何照片與個人資料。"],
+          ["2. 完全本地儲存", "所有照片、對齊參數、指標數值、海報、GIF 與 ZIP 備份檔僅儲存在您的 iPhone 本地沙盒內。"],
+          ["3. 裝置端 AI 推理", "邊緣輪廓偵測、語意分割與差異熱力圖分析均透過本地 CoreML / ONNX 運算完成，影像絕不離開裝置。"],
+          ["4. 系統權限用途", "相機（重影對齊拍攝）、相簿讀寫（匯入照片與儲存匯出）、Face ID / Touch ID（可選隱私鎖）、陀螺儀（水平校準）與本地通知（可選提醒）。"],
+          ["5. 應用程式內購買", "Pro 訂閱與終身買斷透過 Apple App Store 完成，我們不接觸亦不儲存任何付款資訊。"],
+          ["6. 聯絡我們", "如有疑問請來信至 1132324187@qq.com。"]
+        ]
+      },
+      "zh-Hans": {
+        badge: "100% 纯本地运算 · 零服务器上传",
+        title: "隐私政策",
+        updated: "最后更新：2026-12-08 · 应用：Ghost Overlay（同影日记）",
+        sections: [
+          ["1. 核心承诺", "本应用完全在您的 Apple 设备本地离线运行，无需注册账号，也不会收集、上传、出售或共享您的任何照片与个人数据。"],
+          ["2. 完全本地存储", "所有照片、对齐参数、指标数值、海报、GIF 与 ZIP 备份文件仅保存在您的 iPhone 本地沙盒中。"],
+          ["3. 端侧 AI 推理", "边缘轮廓检测、语义分割与差异热力图分析均通过本地 CoreML / ONNX 完成，图像绝不离开设备。"],
+          ["4. 设备权限用途", "相机（重影对齐拍摄）、相册读写（导入照片与保存导出）、Face ID / Touch ID（可选隐私锁）、陀螺仪（水平校准）与本地通知（可选提醒）。"],
+          ["5. 应用内购买", "Pro 订阅与终身买断通过 Apple App Store 完成，我们不接触也不存储任何支付信息。"],
+          ["6. 联系我们", "如有疑问请联系 1132324187@qq.com。"]
+        ]
+      }
+    };
+    const sel = document.getElementById("lang");
+    function render(l) {
+      const d = COPY[l] || COPY.en;
+      document.getElementById("content").innerHTML =
+        `<span class="badge">${d.badge}</span><h1>${d.title}</h1><p class="muted">${d.updated}</p>` +
+        d.sections.map(([h, p]) => `<h2>${h}</h2><p>${p}</p>`).join("");
+    }
+    sel.addEventListener("change", () => render(sel.value));
+    render("en");
+  </script>
+</body>
+</html>
